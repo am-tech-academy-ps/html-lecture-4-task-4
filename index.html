@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<!-- ============================================================
+     Name: Haneen Al-Masri
+     Assignment 4: Bookworm Corner (comments, colors and links)
+     Date: 28/11/2026
+     ============================================================ -->
+<html lang="en">
+<head>
+    <!-- Required in head: charset, viewport, description, and a title -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bookworm Corner - an online bookstore for readers who love classic stories.">
+    <title>Bookworm Corner</title>
+</head>
+<!-- Color theme: a warm cream page with dark brown text.
+     Colors are added ONLY through the style attribute (no style element, no CSS file).
+     Color formats used: name (white, darkred), HEX (#fdf6e3), RGB, HSL, RGBA. -->
+<body style="background-color: #fdf6e3; color: rgb(62, 39, 35); text-align: center;">
+
+    <!-- ========== Header: store name and slogan ========== -->
+    <h1 style="color: darkred;">Bookworm Corner</h1>
+
+    <!-- <strong> = strongly important word (meaning: this word really matters) -->
+    <!-- <em> = emphasized word, the voice stresses it when read aloud -->
+    <p>Read more. <!-- inline comment: this is the store slogan --> <strong>Dream</strong> bigger. Live <em>every</em> story.</p>
+
+    <hr>
+
+    <h2 style="color: hsl(16, 45%, 28%);">Our Featured Books</h2>
+
+    <!-- ========== Book 1: Pride and Prejudice ========== -->
+    <div style="background-color: #fce4ec; border: 2px solid #880e4f;">
+        <!-- Clickable cover: the image sits inside the link -->
+        <a href="https://www.goodreads.com/book/show/1885">
+            <img src="images/pride-and-prejudice.jpg" alt="Cover of Pride and Prejudice, open its page on Goodreads" width="200">
+        </a>
+
+        <!-- <cite> = the title of a creative work (book, film, song...). It sits inside the heading. -->
+        <h3><a href="https://www.goodreads.com/book/show/1885" style="color: #880e4f;"><cite>Pride and Prejudice</cite> on Goodreads</a></h3>
+
+        <!-- <mark> = highlighted text, perfect for a "Best Seller" label -->
+        <p><mark style="background-color: darkred; color: white;">Best Seller</mark></p>
+
+        <p>
+            Author: Jane Austen<br>
+            Rating: 4.8 / 5<br>
+            Edition: 2nd
+        </p>
+
+        <!-- <del> = text that was removed (the old price, crossed out) -->
+        <!-- <ins> = text that was added (the new price that replaces it) -->
+        <p>Price: <del style="color: #616161;">60 NIS</del> <strong><ins style="color: #1b5e20;">45 NIS</ins></strong></p>
+    </div>
+
+    <hr>
+
+    <!-- ========== Book 2: Frankenstein ========== -->
+    <div style="background-color: rgb(227, 242, 253); border: 2px solid rgb(13, 71, 161);">
+        <!-- Clickable cover: the image sits inside the link -->
+        <a href="https://standardebooks.org/ebooks/mary-shelley/frankenstein">
+            <img src="images/frankenstein.jpg" alt="Cover of Frankenstein, open its page on Goodreads" width="200">
+        </a>
+        <h3><a href="https://standardebooks.org/ebooks/mary-shelley/frankenstein" style="color: rgb(13, 71, 161);"><cite>Frankenstein</cite> on Goodreads</a></h3>
+        <p>
+            Author: Mary Shelley<br>
+            Rating: 4.5 / 5<br>
+            Edition: 3rd
+        </p>
+        <p>Price: <del style="color: #616161;">55 NIS</del> <strong><ins style="color: #1b5e20;">40 NIS</ins></strong></p>
+    </div>
+
+    <hr>
+
+    <!-- ========== Book 3: The Alchemist ========== -->
+    <div style="background-color: hsl(45, 100%, 88%); border: 2px solid hsl(30, 90%, 28%);">
+        <!-- Clickable cover: the image sits inside the link -->
+        <a href="https://www.goodreads.com/book/show/865">
+            <img src="images/the-alchemist.jpg" alt="Cover of The Alchemist, open its page on Goodreads" width="200">
+        </a>
+        <h3><a href="https://www.goodreads.com/book/show/865" style="color: hsl(30, 90%, 28%);"><cite>The Alchemist</cite> on Goodreads</a></h3>
+        <p>
+            Author: Paulo Coelho<br>
+            Rating: 4.7 / 5<br>
+            Edition: 1st
+        </p>
+        <p>Price: <del style="color: #616161;">50 NIS</del> <strong><ins style="color: #1b5e20;">38 NIS</ins></strong></p>
+    </div>
+
+    <hr>
+
+    <!-- ========== Hidden section: Book 4 ==========
+         Hidden because this book is not in stock yet.
+         We will remove the comment marks when it arrives. -->
+    <!--
+    <div style="background-color: honeydew; border: 2px solid darkgreen;">
+        <h3><a href="https://www.gutenberg.org/ebooks/1260"><cite>Jane Eyre</cite> on Project Gutenberg</a></h3>
+        <p>
+            Author: Charlotte Bronte<br>
+            Rating: 4.6 / 5<br>
+            Edition: 1st
+        </p>
+        <p>Price: <del style="color: #616161;">52 NIS</del> <strong><ins style="color: #1b5e20;">39 NIS</ins></strong></p>
+    </div>
+    <hr>
+    -->
+
+    <!-- ========== Reader review (short quote inside a paragraph) ========== -->
+    <!-- RGBA: the last number (0.15) makes the background semi-transparent -->
+    <div style="background-color: rgba(141, 110, 99, 0.15);">
+        <h2 style="color: hsl(16, 45%, 28%);">What Readers Say</h2>
+
+        <!-- <q> = a SHORT inline quote. The browser adds the quotation marks for you. -->
+        <p>One happy reader told us: <q>I could not put this book down!</q> We hear this every week.</p>
+
+        <!-- Link to the reviews page. Our quote is from a store customer, so this link goes to more
+             reader reviews. If your quote came from a website, link to that exact page. -->
+        <p><a href="https://www.goodreads.com/book/show/865" style="color: #0d47a1;">See what Goodreads readers say about The Alchemist</a></p>
+
+        <!-- <abbr> with a title = the full meaning appears when you hover over the word -->
+        <p>Every book has its own <abbr title="International Standard Book Number">ISBN</abbr> printed on the back cover.</p>
+    </div>
+
+    <hr>
+
+    <!-- ========== Long quote from a book (separate block) ========== -->
+    <h2 style="color: hsl(16, 45%, 28%);">A Taste of the Story</h2>
+
+    <!-- <blockquote> = a LONG quote shown as its own block.
+         The cite attribute stores the source link (it is not shown on the page). -->
+    <blockquote cite="https://www.goodreads.com/book/show/1885">
+        It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.
+    </blockquote>
+    <p>From <cite>Pride and Prejudice</cite> by Jane Austen</p>
+    <p><a href="https://www.goodreads.com/book/show/1885" style="color: #0d47a1;">Read Pride and Prejudice free on Project Gutenberg</a></p>
+
+    <hr>
+
+    <!-- ========== Little extras ========== -->
+    <!-- <b> and <i> = bold and italic only for LOOK, with no extra meaning (unlike strong and em) -->
+    <p><b>Limited</b> copies, so grab yours while they are <i>fresh</i>.</p>
+
+    <!-- <sup> = superscript (footnote marker). <sub> = subscript (chemical formula). -->
+    <p>Free delivery on orders over 100 NIS<sup>1</sup></p>
+    <p>Best enjoyed with a hot cup of tea (it is mostly H<sub>2</sub>O!)</p>
+
+    <!-- <bdo dir="rtl"> = bi-directional override. It shows this text reversed. -->
+    <!-- On the page you will read: gnidaeR yppaH -->
+    <p><bdo dir="rtl">Happy Reading</bdo></p>
+
+    <!-- <small> = side comments and fine print, shown in smaller text -->
+    <p><small>Delivery takes 3-5 working days inside Palestine.</small></p>
+    <p><small><sup>1</sup> The offer is valid until the end of the month.</small></p>
+
+    <hr>
+
+    <!-- ========== Contact information ========== -->
+    <h2 style="color: hsl(16, 45%, 28%);">Contact Us</h2>
+
+    <!-- <address> = contact information for the page owner (name, address, email, phone) -->
+    <address>
+        Bookworm Corner<br>
+        Main Street, Ramallah, Palestine<br>
+        Email: hello@bookwormcorner.example<br>
+        Phone: +970 2 000 0000
+    </address>
+
+</body>
+</html>
